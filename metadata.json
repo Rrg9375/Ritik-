@@ -1,0 +1,5 @@
+{
+  "name": "WhiteMoney",
+  "description": "Real-time finance news aggregator powered by Google Search grounding.",
+  "requestFramePermissions": []
+}
